@@ -1,7 +1,7 @@
 .env
 .env.*
 !.env.example
-
+.DS_Store
 .venv/
 __pycache__/
 .pytest_cache/
@@ -9,3 +9,4 @@ __pycache__/
 .ruff_cache/
 data/raw/
 data/processed/
+.coverage

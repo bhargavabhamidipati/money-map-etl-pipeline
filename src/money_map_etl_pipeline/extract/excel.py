@@ -1,5 +1,3 @@
-"""Load Excel worksheets into memory without transforming their contents."""
-
 import logging
 from pathlib import Path
 
@@ -7,13 +5,12 @@ import pandas as pd
 
 from ..config.settings import Settings
 
-type ExcelSheets = dict[str, pd.DataFrame]
+type ExcelSheet = tuple[str, pd.DataFrame]
 
 logger = logging.getLogger(__name__)
 
 
-def load_excel_file(settings: Settings) -> ExcelSheets:
-    """Load the configured workbook and return its sheets keyed by name."""
+def load_excel_file(settings: Settings) -> ExcelSheet:
     if settings.app_env != "local":
         raise NotImplementedError("Loading an Excel file from GCS is not implemented yet")
     if settings.input_source != "local":
@@ -23,7 +20,6 @@ def load_excel_file(settings: Settings) -> ExcelSheets:
 
 
 def get_local_excel_path(settings: Settings) -> Path:
-    """Resolve the single configured workbook without scanning the directory."""
     filename = settings.local_input_file
     if not filename or Path(filename).name != filename:
         raise ValueError("LOCAL_INPUT_FILE must be a filename without directory components")
@@ -38,11 +34,13 @@ def get_local_excel_path(settings: Settings) -> Path:
     return path
 
 
-def read_workbook(path: Path) -> ExcelSheets:
-    """Read all sheets, preserving metadata rows for later extraction."""
+def read_workbook(path: Path) -> ExcelSheet:
     logger.debug("Reading Excel workbook: %s", path)
     with pd.ExcelFile(path, engine="openpyxl") as workbook:
-        return pd.read_excel(
-            workbook, sheet_name=None, header=None, dtype=object,
+        if len(workbook.sheet_names) != 1:
+            raise ValueError("Expected exactly one worksheet in the input workbook")
+        sheet_name = str(workbook.sheet_names[0])
+        return sheet_name, pd.read_excel(
+            workbook, sheet_name=0, skiprows=7, header=0, dtype=object,
             keep_default_na=False,
         )

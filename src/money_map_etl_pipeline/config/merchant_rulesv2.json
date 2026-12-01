@@ -1,0 +1,516 @@
+{
+  "categories": [
+    {
+      "id": "electricity",
+      "name": "Electricity"
+    },
+    {
+      "id": "rent",
+      "name": "Rent"
+    },
+    {
+      "id": "internet_mobile_bill",
+      "name": "Internet and mobile bill"
+    },
+    {
+      "id": "sek_to_inr_transfer",
+      "name": "SEK to INR transfer"
+    },
+    {
+      "id": "other",
+      "name": "Other"
+    },
+    {
+      "id": "savings_transfer",
+      "name": "Savings transferred to another account"
+    },
+    {
+      "id": "nordnet",
+      "name": "Nordnet stocks"
+    },
+    {
+      "id": "lon",
+      "name": "Lön (salary)"
+    },
+    {
+      "id": "emi",
+      "name": "EMI"
+    },
+    {
+      "id": "home_insurance",
+      "name": "Home insurance"
+    },
+    {
+      "id": "swish_payments",
+      "name": "Swish payments"
+    }
+  ],
+  "rules": [
+    {
+      "id": "oresundskraft",
+      "merchant": "Öresundskraft",
+      "category_id": "electricity",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Öresundskraft AB"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "rikshem",
+      "merchant": "Rikshem",
+      "category_id": "rent",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "RIKSHEM AB"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "tele2",
+      "merchant": "Tele2",
+      "category_id": "internet_mobile_bill",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Tele2",
+        "Tele2 Faktura",
+        "Swish Tele2 Faktura"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "hallon",
+      "merchant": "Hallon",
+      "category_id": "internet_mobile_bill",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "hallon"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "skrill",
+      "merchant": "Skrill",
+      "category_id": "sek_to_inr_transfer",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "skrill.com"
+      ],
+      "prefixes": [
+        "Skrill",
+        "skrill.com"
+      ]
+    },
+    {
+      "id": "remitly",
+      "merchant": "Remitly",
+      "category_id": "sek_to_inr_transfer",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Remitly"
+      ],
+      "prefixes": [
+        "Remitly"
+      ]
+    },
+    {
+      "id": "wise",
+      "merchant": "Wise",
+      "category_id": "sek_to_inr_transfer",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Wise",
+        "TransferWise"
+      ],
+      "prefixes": [
+        "Wise",
+        "TransferWise"
+      ]
+    },
+    {
+      "id": "espresso_house",
+      "merchant": "Espresso House",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Espresso House"
+      ],
+      "prefixes": [
+        "Espresso House "
+      ]
+    },
+    {
+      "id": "google_cloud",
+      "merchant": "Google Cloud",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "GOOGLE*CLOUD "
+      ]
+    },
+    {
+      "id": "google_one",
+      "merchant": "Google One",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Google One",
+        "GOOGLE *Google O"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "chatgpt",
+      "merchant": "ChatGPT",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "OPENAI *CHATGPT"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "amazon_prime",
+      "merchant": "Amazon Prime",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Amazon Prime"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "uber_one",
+      "merchant": "Uber One",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "UBER*ONE"
+      ]
+    },
+    {
+      "id": "uber_eats",
+      "merchant": "Uber Eats",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "K*Uber Eats",
+        "UBER*EATS"
+      ],
+      "prefixes": [
+        "UBER*EATS "
+      ]
+    },
+    {
+      "id": "uber",
+      "merchant": "Uber",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "K*Uber"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "foodora",
+      "merchant": "Foodora",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "FOODORA AB",
+        "K*foodora se"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "wolt",
+      "merchant": "Wolt",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Wolt"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "ica",
+      "merchant": "ICA",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "ICA ",
+        "MAXI ICA ",
+        "K*ICA "
+      ]
+    },
+    {
+      "id": "coop",
+      "merchant": "Coop",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Coop"
+      ],
+      "prefixes": [
+        "COOP ",
+        "STORA COOP ",
+        "K*Coop "
+      ]
+    },
+    {
+      "id": "hemkop",
+      "merchant": "Hemköp",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "HEMKOP ",
+        "K*Hemkop "
+      ]
+    },
+    {
+      "id": "lidl",
+      "merchant": "Lidl",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "LIDL357HELSINGBO"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "spicy_livs",
+      "merchant": "Spicy Livs",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "SPICY LIVS",
+        "K*Spicy Livs"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "ganapathy",
+      "merchant": "Ganapathy",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "GANAPATHY SUPERM",
+        "K*GANAPATHY"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "filmstaden",
+      "merchant": "Filmstaden",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Filmstaden.se"
+      ],
+      "prefixes": [
+        "FILMSTADEN "
+      ]
+    },
+    {
+      "id": "sl",
+      "merchant": "SL",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "SL",
+        "K*SL",
+        "K*SL SEN DRA",
+        "AB STORSTOCKHOLM"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "sj",
+      "merchant": "SJ",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "SJ AB",
+        "sj.se"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "skanetrafiken",
+      "merchant": "Skånetrafiken",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "SKANETRAFIKEN "
+      ]
+    },
+    {
+      "id": "flixbus",
+      "merchant": "FlixBus",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Flixmobility"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "subway",
+      "merchant": "Subway",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "SUBWAY",
+        "SUB I MOS AB",
+        "SUBWAY CITYTERMI"
+      ],
+      "prefixes": [
+        "Subway "
+      ]
+    },
+    {
+      "id": "max_burgers",
+      "merchant": "Max Burgers",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Max Burgers",
+        "Max app"
+      ],
+      "prefixes": [
+        "Max Burgers "
+      ]
+    },
+    {
+      "id": "dominos",
+      "merchant": "Dominos",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Dominos Pizza"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "ikea",
+      "merchant": "IKEA",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "IKEA ",
+        "K*IKEA "
+      ]
+    },
+    {
+      "id": "jysk",
+      "merchant": "JYSK",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "JYSK"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "elgiganten",
+      "merchant": "Elgiganten",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [],
+      "prefixes": [
+        "Elgiganten "
+      ]
+    },
+    {
+      "id": "webhallen",
+      "merchant": "Webhallen",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "K*Webhallen"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "folktandvarden",
+      "merchant": "Folktandvården",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "FOLKTANDVARDEN S",
+        "FOLKTANDVARDENSK"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "apoteket",
+      "merchant": "Apoteket",
+      "category_id": "other",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "Apoteket Solen",
+        "K*Apoteket B"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "nordnet",
+      "merchant": "Nordnet",
+      "category_id": "nordnet",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "4165841912 Nordn"
+      ],
+      "prefixes": [
+        "Nordnet"
+      ]
+    },
+    {
+      "id": "own_savings_account",
+      "merchant": "Own savings account",
+      "category_id": "savings_transfer",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "821497643544047"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "salary_lon",
+      "merchant": "Salary",
+      "category_id": "lon",
+      "eligible_amount": "amount > 0",
+      "exact": [
+        "LÖN"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "samsung_emi",
+      "merchant": "Samsung",
+      "category_id": "emi",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "K*Samsung El"
+      ],
+      "prefixes": []
+    },
+    {
+      "id": "lf_skane",
+      "merchant": "LF Skåne",
+      "category_id": "home_insurance",
+      "eligible_amount": "amount < 0",
+      "exact": [
+        "LF Skåne",
+        "LF Skane"
+      ],
+      "prefixes": []
+    }
+  ]
+}

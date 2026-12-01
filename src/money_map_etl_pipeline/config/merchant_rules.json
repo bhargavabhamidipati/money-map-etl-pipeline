@@ -1,0 +1,323 @@
+[
+  {
+    "id": "espresso_house",
+    "merchant": "Espresso House",
+    "category_id": "cafes",
+    "exact": [
+      "Espresso House"
+    ],
+    "prefixes": [
+      "Espresso House "
+    ]
+  },
+  {
+    "id": "google_cloud",
+    "merchant": "Google Cloud",
+    "category_id": "cloud_services",
+    "exact": [],
+    "prefixes": [
+      "GOOGLE*CLOUD "
+    ]
+  },
+  {
+    "id": "google_one",
+    "merchant": "Google One",
+    "category_id": "subscriptions",
+    "exact": [
+      "Google One",
+      "GOOGLE *Google O"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "chatgpt",
+    "merchant": "ChatGPT",
+    "category_id": "subscriptions",
+    "exact": [
+      "OPENAI *CHATGPT"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "amazon_prime",
+    "merchant": "Amazon Prime",
+    "category_id": "subscriptions",
+    "exact": [
+      "Amazon Prime"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "uber_one",
+    "merchant": "Uber One",
+    "category_id": "subscriptions",
+    "exact": [],
+    "prefixes": [
+      "UBER*ONE"
+    ]
+  },
+  {
+    "id": "uber_eats",
+    "merchant": "Uber Eats",
+    "category_id": "food_delivery",
+    "exact": [
+      "K*Uber Eats",
+      "UBER*EATS"
+    ],
+    "prefixes": [
+      "UBER*EATS "
+    ]
+  },
+  {
+    "id": "uber",
+    "merchant": "Uber",
+    "category_id": "transport",
+    "exact": [
+      "K*Uber"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "foodora",
+    "merchant": "Foodora",
+    "category_id": "food_delivery",
+    "exact": [
+      "FOODORA AB",
+      "K*foodora se"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "wolt",
+    "merchant": "Wolt",
+    "category_id": "food_delivery",
+    "exact": [
+      "Wolt"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "ica",
+    "merchant": "ICA",
+    "category_id": "groceries",
+    "exact": [],
+    "prefixes": [
+      "ICA ",
+      "MAXI ICA ",
+      "K*ICA "
+    ]
+  },
+  {
+    "id": "coop",
+    "merchant": "Coop",
+    "category_id": "groceries",
+    "exact": [
+      "Coop"
+    ],
+    "prefixes": [
+      "COOP ",
+      "STORA COOP ",
+      "K*Coop "
+    ]
+  },
+  {
+    "id": "hemkop",
+    "merchant": "Hemköp",
+    "category_id": "groceries",
+    "exact": [],
+    "prefixes": [
+      "HEMKOP ",
+      "K*Hemkop "
+    ]
+  },
+  {
+    "id": "lidl",
+    "merchant": "Lidl",
+    "category_id": "groceries",
+    "exact": [
+      "LIDL357HELSINGBO"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "spicy_livs",
+    "merchant": "Spicy Livs",
+    "category_id": "groceries",
+    "exact": [
+      "SPICY LIVS",
+      "K*Spicy Livs"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "ganapathy",
+    "merchant": "Ganapathy",
+    "category_id": "groceries",
+    "exact": [
+      "GANAPATHY SUPERM",
+      "K*GANAPATHY"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "filmstaden",
+    "merchant": "Filmstaden",
+    "category_id": "movies",
+    "exact": [
+      "Filmstaden.se"
+    ],
+    "prefixes": [
+      "FILMSTADEN "
+    ]
+  },
+  {
+    "id": "sl",
+    "merchant": "SL",
+    "category_id": "transport",
+    "exact": [
+      "SL",
+      "K*SL",
+      "K*SL SEN DRA",
+      "AB STORSTOCKHOLM"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "sj",
+    "merchant": "SJ",
+    "category_id": "transport",
+    "exact": [
+      "SJ AB",
+      "sj.se"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "skanetrafiken",
+    "merchant": "Skånetrafiken",
+    "category_id": "transport",
+    "exact": [],
+    "prefixes": [
+      "SKANETRAFIKEN "
+    ]
+  },
+  {
+    "id": "flixbus",
+    "merchant": "FlixBus",
+    "category_id": "transport",
+    "exact": [
+      "Flixmobility"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "subway",
+    "merchant": "Subway",
+    "category_id": "restaurants",
+    "exact": [
+      "SUBWAY",
+      "SUB I MOS AB",
+      "SUBWAY CITYTERMI"
+    ],
+    "prefixes": [
+      "Subway "
+    ]
+  },
+  {
+    "id": "max_burgers",
+    "merchant": "Max Burgers",
+    "category_id": "restaurants",
+    "exact": [
+      "Max Burgers",
+      "Max app"
+    ],
+    "prefixes": [
+      "Max Burgers "
+    ]
+  },
+  {
+    "id": "dominos",
+    "merchant": "Dominos",
+    "category_id": "restaurants",
+    "exact": [
+      "Dominos Pizza"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "ikea",
+    "merchant": "IKEA",
+    "category_id": "home",
+    "exact": [],
+    "prefixes": [
+      "IKEA ",
+      "K*IKEA "
+    ]
+  },
+  {
+    "id": "jysk",
+    "merchant": "JYSK",
+    "category_id": "home",
+    "exact": [
+      "JYSK"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "elgiganten",
+    "merchant": "Elgiganten",
+    "category_id": "electronics",
+    "exact": [],
+    "prefixes": [
+      "Elgiganten "
+    ]
+  },
+  {
+    "id": "webhallen",
+    "merchant": "Webhallen",
+    "category_id": "electronics",
+    "exact": [
+      "K*Webhallen"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "tele2",
+    "merchant": "Tele2",
+    "category_id": "phone",
+    "exact": [
+      "Tele2",
+      "Tele2 Faktura"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "hallon",
+    "merchant": "Hallon",
+    "category_id": "phone",
+    "exact": [
+      "hallon"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "folktandvarden",
+    "merchant": "Folktandvården",
+    "category_id": "health",
+    "exact": [
+      "FOLKTANDVARDEN S",
+      "FOLKTANDVARDENSK"
+    ],
+    "prefixes": []
+  },
+  {
+    "id": "apoteket",
+    "merchant": "Apoteket",
+    "category_id": "health",
+    "exact": [
+      "Apoteket Solen",
+      "K*Apoteket B"
+    ],
+    "prefixes": []
+  }
+]

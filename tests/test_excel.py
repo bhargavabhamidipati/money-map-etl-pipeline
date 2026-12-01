@@ -14,18 +14,32 @@ def settings(tmp_path: Path) -> Settings:
                     None, None, 'transactions', 'sample.xlsx')
 
 
-def test_load_all_sheets_without_interpreting_headers(settings: Settings) -> None:
+def test_load_single_named_sheet_with_row_eight_as_headers(settings: Settings) -> None:
     path = settings.local_input_dir
     workbook = Workbook()
-    workbook.active.append(['Metadata', 'NA'])
-    workbook.create_sheet('Transactions').append(['Amount', '12.30'])
+    workbook.active.title = 'My transactions'
+    for sheet in workbook.worksheets:
+        for row in range(7):
+            sheet.append([f'Metadata {row + 1}', 'Ignored'])
+        sheet.append(['Description', 'Amount'])
+        sheet.append(['NA', '12.30'])
+        sheet.append(['Groceries', '45.00'])
     workbook.save(path / 'sample.xlsx')
     workbook.close()
     (path / 'other.xlsx').write_text('This unrelated workbook must not be read')
-    tables = load_excel_file(settings)
-    assert set(tables) == {'Sheet', 'Transactions'}
-    assert tables['Sheet'].iloc[0].tolist() == ['Metadata', 'NA']
-    assert tables['Transactions'].iloc[0].tolist() == ['Amount', '12.30']
+    sheet_name, table = load_excel_file(settings)
+    assert sheet_name == 'My transactions'
+    assert table.columns.tolist() == ['Description', 'Amount']
+    assert table.values.tolist() == [['NA', '12.30'], ['Groceries', '45.00']]
+
+
+def test_multiple_sheets_are_rejected(settings: Settings) -> None:
+    workbook = Workbook()
+    workbook.create_sheet('Extra')
+    workbook.save(settings.local_input_dir / 'sample.xlsx')
+    workbook.close()
+    with pytest.raises(ValueError, match='exactly one worksheet'):
+        load_excel_file(settings)
 
 
 @pytest.mark.parametrize('environment', ['dev', 'prod'])

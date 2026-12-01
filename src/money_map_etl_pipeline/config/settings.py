@@ -25,7 +25,6 @@ class Settings:
 
 
 def get_settings(env_file: str | Path = ".env") -> Settings:
-    """Load local configuration without overriding existing environment variables."""
     load_dotenv(dotenv_path=env_file, override=False)
     app_env = _get_environment()
     input_source = _get_input_source(app_env)
@@ -35,7 +34,6 @@ def get_settings(env_file: str | Path = ".env") -> Settings:
 
 
 def _get_environment() -> Environment:
-    """Read and validate the application environment."""
     app_env = os.getenv("APP_ENV", "local")
     if app_env not in ("local", "dev", "prod"):
         raise ValueError(f"Invalid APP_ENV: {app_env}")
@@ -43,7 +41,6 @@ def _get_environment() -> Environment:
 
 
 def _get_input_source(app_env: Environment) -> InputSource:
-    """Read the input source and check compatibility with the environment."""
     input_source = os.getenv("INPUT_SOURCE", "local")
     if input_source not in ("local", "gcs"):
         raise ValueError(f"Invalid INPUT_SOURCE: {input_source}")
@@ -53,7 +50,6 @@ def _get_input_source(app_env: Environment) -> InputSource:
 
 
 def _build_settings(app_env: Environment, input_source: InputSource) -> Settings:
-    """Build settings from environment variables and their defaults."""
     return Settings(
         app_env=app_env,
         log_level=os.getenv("LOG_LEVEL", "INFO"),
@@ -74,7 +70,6 @@ def _build_settings(app_env: Environment, input_source: InputSource) -> Settings
 
 
 def _validate_cloud_settings(settings: Settings) -> None:
-    """Require cloud resource identifiers for non-local environments."""
     if settings.app_env == "local":
         return
 
